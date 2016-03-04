@@ -1,1 +1,1 @@
- 1
+Be better,be richer!
